@@ -1,0 +1,7502 @@
+[
+  {
+    "id": 1,
+    "chapter": 1,
+    "group": "rules",
+    "text": "Câu 1: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 1."
+  },
+  {
+    "id": 2,
+    "chapter": 14,
+    "group": "rules",
+    "text": "Câu 2: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 2."
+  },
+  {
+    "id": 3,
+    "chapter": 12,
+    "group": "rules",
+    "text": "Câu 3: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 3."
+  },
+  {
+    "id": 4,
+    "chapter": 7,
+    "group": "rules",
+    "text": "Câu 4: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 4."
+  },
+  {
+    "id": 5,
+    "chapter": 14,
+    "group": "rules",
+    "text": "Câu 5: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 5."
+  },
+  {
+    "id": 6,
+    "chapter": 7,
+    "group": "rules",
+    "text": "Câu 6: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 6."
+  },
+  {
+    "id": 7,
+    "chapter": 9,
+    "group": "rules",
+    "text": "Câu 7: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 7."
+  },
+  {
+    "id": 8,
+    "chapter": 7,
+    "group": "rules",
+    "text": "Câu 8: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 8."
+  },
+  {
+    "id": 9,
+    "chapter": 4,
+    "group": "rules",
+    "text": "Câu 9: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 9."
+  },
+  {
+    "id": 10,
+    "chapter": 12,
+    "group": "rules",
+    "text": "Câu 10: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 10."
+  },
+  {
+    "id": 11,
+    "chapter": 2,
+    "group": "rules",
+    "text": "Câu 11: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 11."
+  },
+  {
+    "id": 12,
+    "chapter": 5,
+    "group": "rules",
+    "text": "Câu 12: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 12."
+  },
+  {
+    "id": 13,
+    "chapter": 6,
+    "group": "rules",
+    "text": "Câu 13: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 13."
+  },
+  {
+    "id": 14,
+    "chapter": 15,
+    "group": "rules",
+    "text": "Câu 14: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 14."
+  },
+  {
+    "id": 15,
+    "chapter": 9,
+    "group": "rules",
+    "text": "Câu 15: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 15."
+  },
+  {
+    "id": 16,
+    "chapter": 8,
+    "group": "rules",
+    "text": "Câu 16: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 16."
+  },
+  {
+    "id": 17,
+    "chapter": 11,
+    "group": "rules",
+    "text": "Câu 17: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 17."
+  },
+  {
+    "id": 18,
+    "chapter": 3,
+    "group": "rules",
+    "text": "Câu 18: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 18."
+  },
+  {
+    "id": 19,
+    "chapter": 6,
+    "group": "rules",
+    "text": "Câu 19: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 19."
+  },
+  {
+    "id": 20,
+    "chapter": 1,
+    "group": "rules",
+    "text": "Câu 20: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 20."
+  },
+  {
+    "id": 21,
+    "chapter": 9,
+    "group": "rules",
+    "text": "Câu 21: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 21."
+  },
+  {
+    "id": 22,
+    "chapter": 9,
+    "group": "rules",
+    "text": "Câu 22: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 22."
+  },
+  {
+    "id": 23,
+    "chapter": 5,
+    "group": "rules",
+    "text": "Câu 23: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 23."
+  },
+  {
+    "id": 24,
+    "chapter": 13,
+    "group": "rules",
+    "text": "Câu 24: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 24."
+  },
+  {
+    "id": 25,
+    "chapter": 10,
+    "group": "rules",
+    "text": "Câu 25: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 25."
+  },
+  {
+    "id": 26,
+    "chapter": 2,
+    "group": "rules",
+    "text": "Câu 26: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 26."
+  },
+  {
+    "id": 27,
+    "chapter": 15,
+    "group": "rules",
+    "text": "Câu 27: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 27."
+  },
+  {
+    "id": 28,
+    "chapter": 15,
+    "group": "rules",
+    "text": "Câu 28: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 28."
+  },
+  {
+    "id": 29,
+    "chapter": 12,
+    "group": "rules",
+    "text": "Câu 29: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 29."
+  },
+  {
+    "id": 30,
+    "chapter": 8,
+    "group": "rules",
+    "text": "Câu 30: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 30."
+  },
+  {
+    "id": 31,
+    "chapter": 4,
+    "group": "rules",
+    "text": "Câu 31: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 31."
+  },
+  {
+    "id": 32,
+    "chapter": 15,
+    "group": "rules",
+    "text": "Câu 32: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 32."
+  },
+  {
+    "id": 33,
+    "chapter": 2,
+    "group": "rules",
+    "text": "Câu 33: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 33."
+  },
+  {
+    "id": 34,
+    "chapter": 15,
+    "group": "rules",
+    "text": "Câu 34: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 34."
+  },
+  {
+    "id": 35,
+    "chapter": 4,
+    "group": "rules",
+    "text": "Câu 35: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 35."
+  },
+  {
+    "id": 36,
+    "chapter": 6,
+    "group": "rules",
+    "text": "Câu 36: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 36."
+  },
+  {
+    "id": 37,
+    "chapter": 1,
+    "group": "rules",
+    "text": "Câu 37: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 37."
+  },
+  {
+    "id": 38,
+    "chapter": 9,
+    "group": "rules",
+    "text": "Câu 38: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 38."
+  },
+  {
+    "id": 39,
+    "chapter": 15,
+    "group": "rules",
+    "text": "Câu 39: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 39."
+  },
+  {
+    "id": 40,
+    "chapter": 3,
+    "group": "rules",
+    "text": "Câu 40: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 40."
+  },
+  {
+    "id": 41,
+    "chapter": 6,
+    "group": "rules",
+    "text": "Câu 41: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 41."
+  },
+  {
+    "id": 42,
+    "chapter": 1,
+    "group": "rules",
+    "text": "Câu 42: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 42."
+  },
+  {
+    "id": 43,
+    "chapter": 10,
+    "group": "rules",
+    "text": "Câu 43: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 43."
+  },
+  {
+    "id": 44,
+    "chapter": 1,
+    "group": "rules",
+    "text": "Câu 44: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 44."
+  },
+  {
+    "id": 45,
+    "chapter": 12,
+    "group": "rules",
+    "text": "Câu 45: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 45."
+  },
+  {
+    "id": 46,
+    "chapter": 11,
+    "group": "rules",
+    "text": "Câu 46: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 46."
+  },
+  {
+    "id": 47,
+    "chapter": 11,
+    "group": "rules",
+    "text": "Câu 47: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 47."
+  },
+  {
+    "id": 48,
+    "chapter": 9,
+    "group": "rules",
+    "text": "Câu 48: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 48."
+  },
+  {
+    "id": 49,
+    "chapter": 3,
+    "group": "rules",
+    "text": "Câu 49: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 49."
+  },
+  {
+    "id": 50,
+    "chapter": 9,
+    "group": "rules",
+    "text": "Câu 50: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 50."
+  },
+  {
+    "id": 51,
+    "chapter": 12,
+    "group": "rules",
+    "text": "Câu 51: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 51."
+  },
+  {
+    "id": 52,
+    "chapter": 2,
+    "group": "rules",
+    "text": "Câu 52: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 52."
+  },
+  {
+    "id": 53,
+    "chapter": 14,
+    "group": "rules",
+    "text": "Câu 53: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 53."
+  },
+  {
+    "id": 54,
+    "chapter": 7,
+    "group": "rules",
+    "text": "Câu 54: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 54."
+  },
+  {
+    "id": 55,
+    "chapter": 7,
+    "group": "rules",
+    "text": "Câu 55: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 55."
+  },
+  {
+    "id": 56,
+    "chapter": 15,
+    "group": "rules",
+    "text": "Câu 56: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 56."
+  },
+  {
+    "id": 57,
+    "chapter": 4,
+    "group": "rules",
+    "text": "Câu 57: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 57."
+  },
+  {
+    "id": 58,
+    "chapter": 13,
+    "group": "rules",
+    "text": "Câu 58: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 58."
+  },
+  {
+    "id": 59,
+    "chapter": 2,
+    "group": "rules",
+    "text": "Câu 59: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 59."
+  },
+  {
+    "id": 60,
+    "chapter": 7,
+    "group": "rules",
+    "text": "Câu 60: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 60."
+  },
+  {
+    "id": 61,
+    "chapter": 1,
+    "group": "rules",
+    "text": "Câu 61: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 61."
+  },
+  {
+    "id": 62,
+    "chapter": 9,
+    "group": "rules",
+    "text": "Câu 62: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 62."
+  },
+  {
+    "id": 63,
+    "chapter": 15,
+    "group": "rules",
+    "text": "Câu 63: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 63."
+  },
+  {
+    "id": 64,
+    "chapter": 12,
+    "group": "rules",
+    "text": "Câu 64: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 64."
+  },
+  {
+    "id": 65,
+    "chapter": 3,
+    "group": "rules",
+    "text": "Câu 65: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 65."
+  },
+  {
+    "id": 66,
+    "chapter": 14,
+    "group": "rules",
+    "text": "Câu 66: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 66."
+  },
+  {
+    "id": 67,
+    "chapter": 5,
+    "group": "rules",
+    "text": "Câu 67: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 67."
+  },
+  {
+    "id": 68,
+    "chapter": 13,
+    "group": "rules",
+    "text": "Câu 68: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 68."
+  },
+  {
+    "id": 69,
+    "chapter": 2,
+    "group": "rules",
+    "text": "Câu 69: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 69."
+  },
+  {
+    "id": 70,
+    "chapter": 7,
+    "group": "rules",
+    "text": "Câu 70: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 70."
+  },
+  {
+    "id": 71,
+    "chapter": 2,
+    "group": "rules",
+    "text": "Câu 71: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 71."
+  },
+  {
+    "id": 72,
+    "chapter": 12,
+    "group": "rules",
+    "text": "Câu 72: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 72."
+  },
+  {
+    "id": 73,
+    "chapter": 1,
+    "group": "rules",
+    "text": "Câu 73: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 73."
+  },
+  {
+    "id": 74,
+    "chapter": 14,
+    "group": "rules",
+    "text": "Câu 74: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 74."
+  },
+  {
+    "id": 75,
+    "chapter": 7,
+    "group": "rules",
+    "text": "Câu 75: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 75."
+  },
+  {
+    "id": 76,
+    "chapter": 5,
+    "group": "rules",
+    "text": "Câu 76: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 76."
+  },
+  {
+    "id": 77,
+    "chapter": 13,
+    "group": "rules",
+    "text": "Câu 77: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 77."
+  },
+  {
+    "id": 78,
+    "chapter": 6,
+    "group": "rules",
+    "text": "Câu 78: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 78."
+  },
+  {
+    "id": 79,
+    "chapter": 10,
+    "group": "rules",
+    "text": "Câu 79: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 79."
+  },
+  {
+    "id": 80,
+    "chapter": 10,
+    "group": "rules",
+    "text": "Câu 80: Đây là câu hỏi mẫu cho nhóm rules. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 80."
+  },
+  {
+    "id": 81,
+    "chapter": 4,
+    "group": "critical",
+    "text": "Câu 81: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 81."
+  },
+  {
+    "id": 82,
+    "chapter": 9,
+    "group": "critical",
+    "text": "Câu 82: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 82."
+  },
+  {
+    "id": 83,
+    "chapter": 7,
+    "group": "critical",
+    "text": "Câu 83: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 83."
+  },
+  {
+    "id": 84,
+    "chapter": 7,
+    "group": "critical",
+    "text": "Câu 84: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 84."
+  },
+  {
+    "id": 85,
+    "chapter": 6,
+    "group": "critical",
+    "text": "Câu 85: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 85."
+  },
+  {
+    "id": 86,
+    "chapter": 11,
+    "group": "critical",
+    "text": "Câu 86: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 86."
+  },
+  {
+    "id": 87,
+    "chapter": 3,
+    "group": "critical",
+    "text": "Câu 87: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 87."
+  },
+  {
+    "id": 88,
+    "chapter": 10,
+    "group": "critical",
+    "text": "Câu 88: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 88."
+  },
+  {
+    "id": 89,
+    "chapter": 3,
+    "group": "critical",
+    "text": "Câu 89: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 89."
+  },
+  {
+    "id": 90,
+    "chapter": 9,
+    "group": "critical",
+    "text": "Câu 90: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 90."
+  },
+  {
+    "id": 91,
+    "chapter": 10,
+    "group": "critical",
+    "text": "Câu 91: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 91."
+  },
+  {
+    "id": 92,
+    "chapter": 15,
+    "group": "critical",
+    "text": "Câu 92: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 92."
+  },
+  {
+    "id": 93,
+    "chapter": 9,
+    "group": "critical",
+    "text": "Câu 93: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 93."
+  },
+  {
+    "id": 94,
+    "chapter": 1,
+    "group": "critical",
+    "text": "Câu 94: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 94."
+  },
+  {
+    "id": 95,
+    "chapter": 10,
+    "group": "critical",
+    "text": "Câu 95: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 95."
+  },
+  {
+    "id": 96,
+    "chapter": 13,
+    "group": "critical",
+    "text": "Câu 96: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 96."
+  },
+  {
+    "id": 97,
+    "chapter": 15,
+    "group": "critical",
+    "text": "Câu 97: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 97."
+  },
+  {
+    "id": 98,
+    "chapter": 3,
+    "group": "critical",
+    "text": "Câu 98: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 98."
+  },
+  {
+    "id": 99,
+    "chapter": 9,
+    "group": "critical",
+    "text": "Câu 99: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 99."
+  },
+  {
+    "id": 100,
+    "chapter": 11,
+    "group": "critical",
+    "text": "Câu 100: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 100."
+  },
+  {
+    "id": 101,
+    "chapter": 4,
+    "group": "critical",
+    "text": "Câu 101: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 101."
+  },
+  {
+    "id": 102,
+    "chapter": 1,
+    "group": "critical",
+    "text": "Câu 102: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 102."
+  },
+  {
+    "id": 103,
+    "chapter": 9,
+    "group": "critical",
+    "text": "Câu 103: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 103."
+  },
+  {
+    "id": 104,
+    "chapter": 14,
+    "group": "critical",
+    "text": "Câu 104: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 104."
+  },
+  {
+    "id": 105,
+    "chapter": 5,
+    "group": "critical",
+    "text": "Câu 105: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 105."
+  },
+  {
+    "id": 106,
+    "chapter": 4,
+    "group": "critical",
+    "text": "Câu 106: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 106."
+  },
+  {
+    "id": 107,
+    "chapter": 8,
+    "group": "critical",
+    "text": "Câu 107: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 107."
+  },
+  {
+    "id": 108,
+    "chapter": 3,
+    "group": "critical",
+    "text": "Câu 108: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 108."
+  },
+  {
+    "id": 109,
+    "chapter": 9,
+    "group": "critical",
+    "text": "Câu 109: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 109."
+  },
+  {
+    "id": 110,
+    "chapter": 7,
+    "group": "critical",
+    "text": "Câu 110: Đây là câu hỏi mẫu cho nhóm critical. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": true,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 110."
+  },
+  {
+    "id": 111,
+    "chapter": 5,
+    "group": "ethics",
+    "text": "Câu 111: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 111."
+  },
+  {
+    "id": 112,
+    "chapter": 3,
+    "group": "ethics",
+    "text": "Câu 112: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 112."
+  },
+  {
+    "id": 113,
+    "chapter": 7,
+    "group": "ethics",
+    "text": "Câu 113: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 113."
+  },
+  {
+    "id": 114,
+    "chapter": 9,
+    "group": "ethics",
+    "text": "Câu 114: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 114."
+  },
+  {
+    "id": 115,
+    "chapter": 11,
+    "group": "ethics",
+    "text": "Câu 115: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 115."
+  },
+  {
+    "id": 116,
+    "chapter": 6,
+    "group": "ethics",
+    "text": "Câu 116: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 116."
+  },
+  {
+    "id": 117,
+    "chapter": 3,
+    "group": "ethics",
+    "text": "Câu 117: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 117."
+  },
+  {
+    "id": 118,
+    "chapter": 11,
+    "group": "ethics",
+    "text": "Câu 118: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 118."
+  },
+  {
+    "id": 119,
+    "chapter": 13,
+    "group": "ethics",
+    "text": "Câu 119: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 119."
+  },
+  {
+    "id": 120,
+    "chapter": 5,
+    "group": "ethics",
+    "text": "Câu 120: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 120."
+  },
+  {
+    "id": 121,
+    "chapter": 3,
+    "group": "ethics",
+    "text": "Câu 121: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 121."
+  },
+  {
+    "id": 122,
+    "chapter": 11,
+    "group": "ethics",
+    "text": "Câu 122: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 122."
+  },
+  {
+    "id": 123,
+    "chapter": 13,
+    "group": "ethics",
+    "text": "Câu 123: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 123."
+  },
+  {
+    "id": 124,
+    "chapter": 15,
+    "group": "ethics",
+    "text": "Câu 124: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 124."
+  },
+  {
+    "id": 125,
+    "chapter": 15,
+    "group": "ethics",
+    "text": "Câu 125: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 125."
+  },
+  {
+    "id": 126,
+    "chapter": 9,
+    "group": "ethics",
+    "text": "Câu 126: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 126."
+  },
+  {
+    "id": 127,
+    "chapter": 14,
+    "group": "ethics",
+    "text": "Câu 127: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 127."
+  },
+  {
+    "id": 128,
+    "chapter": 14,
+    "group": "ethics",
+    "text": "Câu 128: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 128."
+  },
+  {
+    "id": 129,
+    "chapter": 11,
+    "group": "ethics",
+    "text": "Câu 129: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 129."
+  },
+  {
+    "id": 130,
+    "chapter": 14,
+    "group": "ethics",
+    "text": "Câu 130: Đây là câu hỏi mẫu cho nhóm ethics. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 130."
+  },
+  {
+    "id": 131,
+    "chapter": 15,
+    "group": "technique",
+    "text": "Câu 131: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 131."
+  },
+  {
+    "id": 132,
+    "chapter": 11,
+    "group": "technique",
+    "text": "Câu 132: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 132."
+  },
+  {
+    "id": 133,
+    "chapter": 6,
+    "group": "technique",
+    "text": "Câu 133: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 133."
+  },
+  {
+    "id": 134,
+    "chapter": 13,
+    "group": "technique",
+    "text": "Câu 134: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 134."
+  },
+  {
+    "id": 135,
+    "chapter": 6,
+    "group": "technique",
+    "text": "Câu 135: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 135."
+  },
+  {
+    "id": 136,
+    "chapter": 14,
+    "group": "technique",
+    "text": "Câu 136: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 136."
+  },
+  {
+    "id": 137,
+    "chapter": 4,
+    "group": "technique",
+    "text": "Câu 137: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 137."
+  },
+  {
+    "id": 138,
+    "chapter": 3,
+    "group": "technique",
+    "text": "Câu 138: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 138."
+  },
+  {
+    "id": 139,
+    "chapter": 2,
+    "group": "technique",
+    "text": "Câu 139: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 139."
+  },
+  {
+    "id": 140,
+    "chapter": 5,
+    "group": "technique",
+    "text": "Câu 140: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 140."
+  },
+  {
+    "id": 141,
+    "chapter": 15,
+    "group": "technique",
+    "text": "Câu 141: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 141."
+  },
+  {
+    "id": 142,
+    "chapter": 6,
+    "group": "technique",
+    "text": "Câu 142: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 142."
+  },
+  {
+    "id": 143,
+    "chapter": 13,
+    "group": "technique",
+    "text": "Câu 143: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 143."
+  },
+  {
+    "id": 144,
+    "chapter": 10,
+    "group": "technique",
+    "text": "Câu 144: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 144."
+  },
+  {
+    "id": 145,
+    "chapter": 5,
+    "group": "technique",
+    "text": "Câu 145: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 145."
+  },
+  {
+    "id": 146,
+    "chapter": 10,
+    "group": "technique",
+    "text": "Câu 146: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 146."
+  },
+  {
+    "id": 147,
+    "chapter": 1,
+    "group": "technique",
+    "text": "Câu 147: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 147."
+  },
+  {
+    "id": 148,
+    "chapter": 8,
+    "group": "technique",
+    "text": "Câu 148: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 148."
+  },
+  {
+    "id": 149,
+    "chapter": 6,
+    "group": "technique",
+    "text": "Câu 149: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 149."
+  },
+  {
+    "id": 150,
+    "chapter": 14,
+    "group": "technique",
+    "text": "Câu 150: Đây là câu hỏi mẫu cho nhóm technique. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 150."
+  },
+  {
+    "id": 151,
+    "chapter": 12,
+    "group": "signs",
+    "text": "Câu 151: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 151."
+  },
+  {
+    "id": 152,
+    "chapter": 14,
+    "group": "signs",
+    "text": "Câu 152: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 152."
+  },
+  {
+    "id": 153,
+    "chapter": 5,
+    "group": "signs",
+    "text": "Câu 153: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 153."
+  },
+  {
+    "id": 154,
+    "chapter": 6,
+    "group": "signs",
+    "text": "Câu 154: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 154."
+  },
+  {
+    "id": 155,
+    "chapter": 6,
+    "group": "signs",
+    "text": "Câu 155: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 155."
+  },
+  {
+    "id": 156,
+    "chapter": 7,
+    "group": "signs",
+    "text": "Câu 156: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 156."
+  },
+  {
+    "id": 157,
+    "chapter": 2,
+    "group": "signs",
+    "text": "Câu 157: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 157."
+  },
+  {
+    "id": 158,
+    "chapter": 1,
+    "group": "signs",
+    "text": "Câu 158: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 158."
+  },
+  {
+    "id": 159,
+    "chapter": 5,
+    "group": "signs",
+    "text": "Câu 159: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 159."
+  },
+  {
+    "id": 160,
+    "chapter": 15,
+    "group": "signs",
+    "text": "Câu 160: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 160."
+  },
+  {
+    "id": 161,
+    "chapter": 5,
+    "group": "signs",
+    "text": "Câu 161: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 161."
+  },
+  {
+    "id": 162,
+    "chapter": 1,
+    "group": "signs",
+    "text": "Câu 162: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 162."
+  },
+  {
+    "id": 163,
+    "chapter": 3,
+    "group": "signs",
+    "text": "Câu 163: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 163."
+  },
+  {
+    "id": 164,
+    "chapter": 14,
+    "group": "signs",
+    "text": "Câu 164: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 164."
+  },
+  {
+    "id": 165,
+    "chapter": 12,
+    "group": "signs",
+    "text": "Câu 165: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 165."
+  },
+  {
+    "id": 166,
+    "chapter": 8,
+    "group": "signs",
+    "text": "Câu 166: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 166."
+  },
+  {
+    "id": 167,
+    "chapter": 12,
+    "group": "signs",
+    "text": "Câu 167: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 167."
+  },
+  {
+    "id": 168,
+    "chapter": 13,
+    "group": "signs",
+    "text": "Câu 168: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 168."
+  },
+  {
+    "id": 169,
+    "chapter": 4,
+    "group": "signs",
+    "text": "Câu 169: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 169."
+  },
+  {
+    "id": 170,
+    "chapter": 2,
+    "group": "signs",
+    "text": "Câu 170: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 170."
+  },
+  {
+    "id": 171,
+    "chapter": 3,
+    "group": "signs",
+    "text": "Câu 171: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 171."
+  },
+  {
+    "id": 172,
+    "chapter": 11,
+    "group": "signs",
+    "text": "Câu 172: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 172."
+  },
+  {
+    "id": 173,
+    "chapter": 14,
+    "group": "signs",
+    "text": "Câu 173: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 173."
+  },
+  {
+    "id": 174,
+    "chapter": 9,
+    "group": "signs",
+    "text": "Câu 174: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 174."
+  },
+  {
+    "id": 175,
+    "chapter": 10,
+    "group": "signs",
+    "text": "Câu 175: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 175."
+  },
+  {
+    "id": 176,
+    "chapter": 11,
+    "group": "signs",
+    "text": "Câu 176: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 176."
+  },
+  {
+    "id": 177,
+    "chapter": 7,
+    "group": "signs",
+    "text": "Câu 177: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 177."
+  },
+  {
+    "id": 178,
+    "chapter": 7,
+    "group": "signs",
+    "text": "Câu 178: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 178."
+  },
+  {
+    "id": 179,
+    "chapter": 8,
+    "group": "signs",
+    "text": "Câu 179: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 179."
+  },
+  {
+    "id": 180,
+    "chapter": 7,
+    "group": "signs",
+    "text": "Câu 180: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 180."
+  },
+  {
+    "id": 181,
+    "chapter": 4,
+    "group": "signs",
+    "text": "Câu 181: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 181."
+  },
+  {
+    "id": 182,
+    "chapter": 3,
+    "group": "signs",
+    "text": "Câu 182: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 182."
+  },
+  {
+    "id": 183,
+    "chapter": 5,
+    "group": "signs",
+    "text": "Câu 183: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 183."
+  },
+  {
+    "id": 184,
+    "chapter": 3,
+    "group": "signs",
+    "text": "Câu 184: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 184."
+  },
+  {
+    "id": 185,
+    "chapter": 8,
+    "group": "signs",
+    "text": "Câu 185: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 185."
+  },
+  {
+    "id": 186,
+    "chapter": 8,
+    "group": "signs",
+    "text": "Câu 186: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 186."
+  },
+  {
+    "id": 187,
+    "chapter": 15,
+    "group": "signs",
+    "text": "Câu 187: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 187."
+  },
+  {
+    "id": 188,
+    "chapter": 12,
+    "group": "signs",
+    "text": "Câu 188: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 188."
+  },
+  {
+    "id": 189,
+    "chapter": 12,
+    "group": "signs",
+    "text": "Câu 189: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 189."
+  },
+  {
+    "id": 190,
+    "chapter": 11,
+    "group": "signs",
+    "text": "Câu 190: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 190."
+  },
+  {
+    "id": 191,
+    "chapter": 13,
+    "group": "signs",
+    "text": "Câu 191: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 191."
+  },
+  {
+    "id": 192,
+    "chapter": 3,
+    "group": "signs",
+    "text": "Câu 192: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 192."
+  },
+  {
+    "id": 193,
+    "chapter": 10,
+    "group": "signs",
+    "text": "Câu 193: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 193."
+  },
+  {
+    "id": 194,
+    "chapter": 5,
+    "group": "signs",
+    "text": "Câu 194: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 194."
+  },
+  {
+    "id": 195,
+    "chapter": 15,
+    "group": "signs",
+    "text": "Câu 195: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 195."
+  },
+  {
+    "id": 196,
+    "chapter": 13,
+    "group": "signs",
+    "text": "Câu 196: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 196."
+  },
+  {
+    "id": 197,
+    "chapter": 1,
+    "group": "signs",
+    "text": "Câu 197: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 197."
+  },
+  {
+    "id": 198,
+    "chapter": 10,
+    "group": "signs",
+    "text": "Câu 198: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 198."
+  },
+  {
+    "id": 199,
+    "chapter": 4,
+    "group": "signs",
+    "text": "Câu 199: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 199."
+  },
+  {
+    "id": 200,
+    "chapter": 3,
+    "group": "signs",
+    "text": "Câu 200: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 200."
+  },
+  {
+    "id": 201,
+    "chapter": 6,
+    "group": "signs",
+    "text": "Câu 201: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 201."
+  },
+  {
+    "id": 202,
+    "chapter": 8,
+    "group": "signs",
+    "text": "Câu 202: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 202."
+  },
+  {
+    "id": 203,
+    "chapter": 4,
+    "group": "signs",
+    "text": "Câu 203: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 203."
+  },
+  {
+    "id": 204,
+    "chapter": 8,
+    "group": "signs",
+    "text": "Câu 204: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 204."
+  },
+  {
+    "id": 205,
+    "chapter": 7,
+    "group": "signs",
+    "text": "Câu 205: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 205."
+  },
+  {
+    "id": 206,
+    "chapter": 12,
+    "group": "signs",
+    "text": "Câu 206: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 206."
+  },
+  {
+    "id": 207,
+    "chapter": 13,
+    "group": "signs",
+    "text": "Câu 207: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 207."
+  },
+  {
+    "id": 208,
+    "chapter": 7,
+    "group": "signs",
+    "text": "Câu 208: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 208."
+  },
+  {
+    "id": 209,
+    "chapter": 3,
+    "group": "signs",
+    "text": "Câu 209: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 209."
+  },
+  {
+    "id": 210,
+    "chapter": 12,
+    "group": "signs",
+    "text": "Câu 210: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 210."
+  },
+  {
+    "id": 211,
+    "chapter": 5,
+    "group": "signs",
+    "text": "Câu 211: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 211."
+  },
+  {
+    "id": 212,
+    "chapter": 15,
+    "group": "signs",
+    "text": "Câu 212: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 212."
+  },
+  {
+    "id": 213,
+    "chapter": 6,
+    "group": "signs",
+    "text": "Câu 213: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 213."
+  },
+  {
+    "id": 214,
+    "chapter": 5,
+    "group": "signs",
+    "text": "Câu 214: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 214."
+  },
+  {
+    "id": 215,
+    "chapter": 7,
+    "group": "signs",
+    "text": "Câu 215: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 215."
+  },
+  {
+    "id": 216,
+    "chapter": 12,
+    "group": "signs",
+    "text": "Câu 216: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 216."
+  },
+  {
+    "id": 217,
+    "chapter": 7,
+    "group": "signs",
+    "text": "Câu 217: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 217."
+  },
+  {
+    "id": 218,
+    "chapter": 14,
+    "group": "signs",
+    "text": "Câu 218: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 218."
+  },
+  {
+    "id": 219,
+    "chapter": 5,
+    "group": "signs",
+    "text": "Câu 219: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 219."
+  },
+  {
+    "id": 220,
+    "chapter": 4,
+    "group": "signs",
+    "text": "Câu 220: Đây là câu hỏi mẫu cho nhóm signs. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 220."
+  },
+  {
+    "id": 221,
+    "chapter": 4,
+    "group": "situations",
+    "text": "Câu 221: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 221."
+  },
+  {
+    "id": 222,
+    "chapter": 6,
+    "group": "situations",
+    "text": "Câu 222: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 222."
+  },
+  {
+    "id": 223,
+    "chapter": 5,
+    "group": "situations",
+    "text": "Câu 223: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 223."
+  },
+  {
+    "id": 224,
+    "chapter": 14,
+    "group": "situations",
+    "text": "Câu 224: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 224."
+  },
+  {
+    "id": 225,
+    "chapter": 6,
+    "group": "situations",
+    "text": "Câu 225: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 225."
+  },
+  {
+    "id": 226,
+    "chapter": 8,
+    "group": "situations",
+    "text": "Câu 226: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 226."
+  },
+  {
+    "id": 227,
+    "chapter": 3,
+    "group": "situations",
+    "text": "Câu 227: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 227."
+  },
+  {
+    "id": 228,
+    "chapter": 8,
+    "group": "situations",
+    "text": "Câu 228: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 228."
+  },
+  {
+    "id": 229,
+    "chapter": 4,
+    "group": "situations",
+    "text": "Câu 229: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 229."
+  },
+  {
+    "id": 230,
+    "chapter": 9,
+    "group": "situations",
+    "text": "Câu 230: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 230."
+  },
+  {
+    "id": 231,
+    "chapter": 8,
+    "group": "situations",
+    "text": "Câu 231: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 231."
+  },
+  {
+    "id": 232,
+    "chapter": 8,
+    "group": "situations",
+    "text": "Câu 232: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 232."
+  },
+  {
+    "id": 233,
+    "chapter": 1,
+    "group": "situations",
+    "text": "Câu 233: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 233."
+  },
+  {
+    "id": 234,
+    "chapter": 3,
+    "group": "situations",
+    "text": "Câu 234: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 234."
+  },
+  {
+    "id": 235,
+    "chapter": 3,
+    "group": "situations",
+    "text": "Câu 235: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 235."
+  },
+  {
+    "id": 236,
+    "chapter": 11,
+    "group": "situations",
+    "text": "Câu 236: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 236."
+  },
+  {
+    "id": 237,
+    "chapter": 10,
+    "group": "situations",
+    "text": "Câu 237: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 237."
+  },
+  {
+    "id": 238,
+    "chapter": 8,
+    "group": "situations",
+    "text": "Câu 238: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 238."
+  },
+  {
+    "id": 239,
+    "chapter": 13,
+    "group": "situations",
+    "text": "Câu 239: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 239."
+  },
+  {
+    "id": 240,
+    "chapter": 4,
+    "group": "situations",
+    "text": "Câu 240: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 240."
+  },
+  {
+    "id": 241,
+    "chapter": 5,
+    "group": "situations",
+    "text": "Câu 241: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 241."
+  },
+  {
+    "id": 242,
+    "chapter": 12,
+    "group": "situations",
+    "text": "Câu 242: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 242."
+  },
+  {
+    "id": 243,
+    "chapter": 14,
+    "group": "situations",
+    "text": "Câu 243: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 243."
+  },
+  {
+    "id": 244,
+    "chapter": 8,
+    "group": "situations",
+    "text": "Câu 244: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 244."
+  },
+  {
+    "id": 245,
+    "chapter": 14,
+    "group": "situations",
+    "text": "Câu 245: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 245."
+  },
+  {
+    "id": 246,
+    "chapter": 5,
+    "group": "situations",
+    "text": "Câu 246: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 246."
+  },
+  {
+    "id": 247,
+    "chapter": 4,
+    "group": "situations",
+    "text": "Câu 247: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 247."
+  },
+  {
+    "id": 248,
+    "chapter": 1,
+    "group": "situations",
+    "text": "Câu 248: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": "/placeholder.svg",
+    "explanation": "Đây là giải thích mẫu cho câu 248."
+  },
+  {
+    "id": 249,
+    "chapter": 4,
+    "group": "situations",
+    "text": "Câu 249: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 249."
+  },
+  {
+    "id": 250,
+    "chapter": 2,
+    "group": "situations",
+    "text": "Câu 250: Đây là câu hỏi mẫu cho nhóm situations. Hãy chọn đáp án đúng nhất.",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Đáp án A"
+      },
+      {
+        "key": "B",
+        "text": "Đáp án B"
+      },
+      {
+        "key": "C",
+        "text": "Đáp án C"
+      },
+      {
+        "key": "D",
+        "text": "Đáp án D"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "isCritical": false,
+    "image": null,
+    "explanation": "Đây là giải thích mẫu cho câu 250."
+  }
+]
